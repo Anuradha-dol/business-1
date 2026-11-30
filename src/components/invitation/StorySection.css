@@ -22,12 +22,13 @@
 
 .story-card__families {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 32px minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   align-items: center;
-  gap: 5px;
+  justify-items: center;
   margin: 25px auto 0;
 }
 
+.story-card__family { width: 100%; }
 .story-card__family p { margin: 0; }
 .story-card__label {
   color: #a07833;
@@ -51,6 +52,7 @@
   font: 12px/1.5 Georgia, serif;
 }
 .story-card__joining {
+  margin: 8px 0;
   color: #b48648;
   font: 400 30px/1 'Great Vibes', cursive;
 }
@@ -65,8 +67,8 @@
    The same scroll-driven motion works in either direction and on tab clicks. */
 @media (prefers-reduced-motion: no-preference) {
   .story-card__heading { transform: translate3d(0, calc(var(--invitation-scene-early, 0) * 12px), 0); }
-  .story-card__family--groom { transform: translate3d(calc(var(--invitation-scene-motion, 0) * -27px), calc(var(--invitation-scene-motion, 0) * 18px), 0); }
-  .story-card__family--bride { transform: translate3d(calc(var(--invitation-scene-late, 0) * 27px), calc(var(--invitation-scene-late, 0) * 18px), 0); }
+  .story-card__family--groom { transform: translate3d(0, calc(var(--invitation-scene-motion, 0) * 18px), 0); }
+  .story-card__family--bride { transform: translate3d(0, calc(var(--invitation-scene-late, 0) * 18px), 0); }
   .story-card__joining { transform: translate3d(0, calc(var(--invitation-scene-late, 0) * 24px), 0); }
   .story-card__invitation { transform: translate3d(0, calc(var(--invitation-scene-late, 0) * 34px), 0); }
 }
@@ -75,7 +77,6 @@
   .story-card__inner { padding: 20px 20px 26px; }
   .story-card__families {
     grid-template-columns: 1fr;
-    gap: 10px;
     margin-top: 17px;
   }
   .story-card__name { margin-top: 4px !important; font-size: 25px; }

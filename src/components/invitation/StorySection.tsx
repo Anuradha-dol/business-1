@@ -39,18 +39,18 @@ export default function StorySection({ active }: { active: boolean }) {
         </div>
 
         <div className="story-card__families">
-          <div className="story-card__family story-card__family--groom">
-            <p className="story-card__label">The Groom</p>
-            <p className="story-card__name">Madhawa Nimalarathna</p>
-            <p className="story-card__relation">Beloved son of</p>
-            <p className="story-card__parents">Mr. W. G. Nimalarathna<br />&amp; Mrs. W. Pushpa Kumudini</p>
-          </div>
-          <span className="story-card__joining">&amp;</span>
           <div className="story-card__family story-card__family--bride">
             <p className="story-card__label">The Bride</p>
             <p className="story-card__name">Himeshi Thenuwara</p>
             <p className="story-card__relation">Beloved daughter of</p>
             <p className="story-card__parents">Mr. Cyril Premanath<br />&amp; Mrs. Ramyalatha Kuruwage</p>
+          </div>
+          <span className="story-card__joining">&amp;</span>
+          <div className="story-card__family story-card__family--groom">
+            <p className="story-card__label">The Groom</p>
+            <p className="story-card__name">Madhawa Nimalarathna</p>
+            <p className="story-card__relation">Beloved son of</p>
+            <p className="story-card__parents">Mr. W. G. Nimalarathna<br />&amp; Mrs. W. Pushpa Kumudini</p>
           </div>
         </div>
 
