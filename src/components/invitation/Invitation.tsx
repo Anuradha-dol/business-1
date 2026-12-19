@@ -579,10 +579,10 @@ export default function Invitation({ onReplay, music }: Props) {
                   <span className="day-date-display__month-year">{wedding.month} {wedding.year}</span>
                 </time>
                 <div className="day-timeline">
-                  <TimelineItem icon={<DayCeremonyIcon />} title="Wedding Ceremony" detail="4:00 PM" delay={160} />
-                  <TimelineItem icon={<DayPoruwaIcon />} title="Poruwa Ceremony" detail="4:14 PM" delay={260} />
-                  <TimelineItem icon={<DayToastIcon />} title="Cocktail &amp; Reception" detail="4:55 PM" delay={360} />
-                  <TimelineItem icon={<DayFarewellIcon />} title="Couple’s Farewell" detail="10:15 PM" delay={460} />
+                  <TimelineItem icon={<DayCeremonyIcon />} title="Wedding Ceremony" detail="5:00 PM" delay={160} />
+                  <TimelineItem icon={<DayPoruwaIcon />} title="Poruwa Ceremony" detail="5:15 PM" delay={260} />
+                  <TimelineItem icon={<DayToastIcon />} title="Cocktail &amp; Reception" detail="5:55 PM" delay={360} />
+                  <TimelineItem icon={<DayFarewellIcon />} title="Couple’s Farewell" detail="10:51 PM" delay={460} />
                 </div>
               </div>
             </div>
